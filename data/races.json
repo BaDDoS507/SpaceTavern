@@ -1,0 +1,392 @@
+[
+  {
+    "defName": "G_CentaurFourArm",
+    "name": "Центавроид с четырьмя руками",
+    "price": 1750,
+    "copy": "!pawn G_CentaurFourArm"
+  },
+  {
+    "defName": "G_CentaurFourArmWinged",
+    "name": "Центавроид с четырьмя руками и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_CentaurFourArmWinged"
+  },
+  {
+    "defName": "G_CentaurSixArm",
+    "name": "Центавроид с шестью руками",
+    "price": 1750,
+    "copy": "!pawn G_CentaurSixArm"
+  },
+  {
+    "defName": "G_CentaurSixArmWinged",
+    "name": "Центавроид с шестью руками и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_CentaurSixArmWinged"
+  },
+  {
+    "defName": "G_CentaurWinged",
+    "name": "Центавроид с крыльями",
+    "price": 1750,
+    "copy": "!pawn G_CentaurWinged"
+  },
+  {
+    "defName": "G_FourArmTailed",
+    "name": "Четырёхрукий гуманоид с хвостом",
+    "price": 1750,
+    "copy": "!pawn G_FourArmTailed"
+  },
+  {
+    "defName": "G_FourArmTailedWinged",
+    "name": "Четырёхрукий гуманоид с хвостом и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_FourArmTailedWinged"
+  },
+  {
+    "defName": "G_FourArmWinged",
+    "name": "Четырёхрукий гуманоид с крыльями",
+    "price": 1750,
+    "copy": "!pawn G_FourArmWinged"
+  },
+  {
+    "defName": "M_MechaTailed",
+    "name": "Мех с хвостом",
+    "price": 2500,
+    "copy": "!pawn M_MechaTailed"
+  },
+  {
+    "defName": "M_MechaTailedWinged",
+    "name": "Мех с хвостом и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaTailedWinged"
+  },
+  {
+    "defName": "M_MechaFourArm",
+    "name": "Мех с четырьмя руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaFourArm"
+  },
+  {
+    "defName": "M_MechaFourArmTailed",
+    "name": "Мех с четырьмя руками и хвостом",
+    "price": 2500,
+    "copy": "!pawn M_MechaFourArmTailed"
+  },
+  {
+    "defName": "M_MechaFourArmTailedWinged",
+    "name": "Мех с четырьмя руками, хвостом и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaFourArmTailedWinged"
+  },
+  {
+    "defName": "M_MechaFourArmWinged",
+    "name": "Мех с четырьмя руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaFourArmWinged"
+  },
+  {
+    "defName": "M_MechaCentaur",
+    "name": "Мех с четырьмя ногами",
+    "price": 2500,
+    "copy": "!pawn M_MechaCentaur"
+  },
+  {
+    "defName": "M_MechaCentaurFourArm",
+    "name": "Мех с четырьмя ногами и четырьмя руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaCentaurFourArm"
+  },
+  {
+    "defName": "M_MechaCentaurFourArmWinged",
+    "name": "Мех с четырьмя ногами, четырьмя руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaCentaurFourArmWinged"
+  },
+  {
+    "defName": "M_MechaCentaurSixArm",
+    "name": "Мех с четырьмя ногами и шестью руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaCentaurSixArm"
+  },
+  {
+    "defName": "M_MechaCentaurSixArmWinged",
+    "name": "Мех с четырьмя ногами, шестью руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaCentaurSixArmWinged"
+  },
+  {
+    "defName": "M_MechaCentaurWinged",
+    "name": "Мех с четырьмя ногами и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaCentaurWinged"
+  },
+  {
+    "defName": "M_MechaSnek",
+    "name": "Мех со змеиным хвостом",
+    "price": 2500,
+    "copy": "!pawn M_MechaSnek"
+  },
+  {
+    "defName": "M_MechaSnekFourArm",
+    "name": "Мех со змеиным хвостом и четырьмя руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaSnekFourArm"
+  },
+  {
+    "defName": "M_MechaSnekFourArmWinged",
+    "name": "Мех со змеиным хвостом, четырьмя руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSnekFourArmWinged"
+  },
+  {
+    "defName": "M_MechaSnekSixArm",
+    "name": "Мех со змеиным хвостом и шестью руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaSnekSixArm"
+  },
+  {
+    "defName": "M_MechaSnekSixArmWinged",
+    "name": "Мех со змеиным хвостом, шестью руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSnekSixArmWinged"
+  },
+  {
+    "defName": "M_MechaSnekWinged",
+    "name": "Мех со змеиным хвостом и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSnekWinged"
+  },
+  {
+    "defName": "M_MechaSixArm",
+    "name": "Мех с шестью руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaSixArm"
+  },
+  {
+    "defName": "M_MechaSixArmTailed",
+    "name": "Мех с шестью руками и хвостом",
+    "price": 2500,
+    "copy": "!pawn M_MechaSixArmTailed"
+  },
+  {
+    "defName": "M_MechaSixArmTailedWinged",
+    "name": "Мех с шестью руками, хвостом и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSixArmTailedWinged"
+  },
+  {
+    "defName": "M_MechaSixArmWinged",
+    "name": "Мех с шестью руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSixArmWinged"
+  },
+  {
+    "defName": "M_MechaSpooder",
+    "name": "Мех с паучьим брюшком",
+    "price": 2500,
+    "copy": "!pawn M_MechaSpooder"
+  },
+  {
+    "defName": "M_MechaSpooderFourArm",
+    "name": "Мех с паучьим брюшком и четырьмя руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaSpooderFourArm"
+  },
+  {
+    "defName": "M_MechaSpooderFourArmWinged",
+    "name": "Мех с паучьим брюшком, четырьмя руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSpooderFourArmWinged"
+  },
+  {
+    "defName": "M_MechaSpooderSixArm",
+    "name": "Мех с паучьим брюшком и шестью руками",
+    "price": 2500,
+    "copy": "!pawn M_MechaSpooderSixArm"
+  },
+  {
+    "defName": "M_MechaSpooderSixArmWinged",
+    "name": "Мех с паучьим брюшком, шестью руками и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSpooderSixArmWinged"
+  },
+  {
+    "defName": "M_MechaSpooderWinged",
+    "name": "Мех с паучьим брюшком и крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaSpooderWinged"
+  },
+  {
+    "defName": "M_MechaWinged",
+    "name": "Мех с крыльями",
+    "price": 2500,
+    "copy": "!pawn M_MechaWinged"
+  },
+  {
+    "defName": "G_SnekFourArm",
+    "name": "Змееподобный с четырьмя руками",
+    "price": 1750,
+    "copy": "!pawn G_SnekFourArm"
+  },
+  {
+    "defName": "G_SnekFourArmWinged",
+    "name": "Змееподобный с четырьмя руками и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SnekFourArmWinged"
+  },
+  {
+    "defName": "G_SnekSixArm",
+    "name": "Змееподобный с шестью руками",
+    "price": 1750,
+    "copy": "!pawn G_SnekSixArm"
+  },
+  {
+    "defName": "G_SnekSixArmWinged",
+    "name": "Змееподобный с шестью руками и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SnekSixArmWinged"
+  },
+  {
+    "defName": "G_SnekWinged",
+    "name": "Змееподобный с крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SnekWinged"
+  },
+  {
+    "defName": "G_SixArmTailed",
+    "name": "Шестирукий гуманоид с хвостом",
+    "price": 1750,
+    "copy": "!pawn G_SixArmTailed"
+  },
+  {
+    "defName": "G_SixArmTailedWinged",
+    "name": "Шестирукий гуманоид с хвостом и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SixArmTailedWinged"
+  },
+  {
+    "defName": "G_SixArmWinged",
+    "name": "Шестирукий гуманоид с крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SixArmWinged"
+  },
+  {
+    "defName": "G_SpooderFourArm",
+    "name": "Паукообразный с четырьмя руками",
+    "price": 1750,
+    "copy": "!pawn G_SpooderFourArm"
+  },
+  {
+    "defName": "G_SpooderFourArmWinged",
+    "name": "Паукообразный с четырьмя руками и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SpooderFourArmWinged"
+  },
+  {
+    "defName": "G_SpooderSixArm",
+    "name": "Паукообразный с шестью руками",
+    "price": 1750,
+    "copy": "!pawn G_SpooderSixArm"
+  },
+  {
+    "defName": "G_SpooderSixArmWinged",
+    "name": "Паукообразный с шестью руками и крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SpooderSixArmWinged"
+  },
+  {
+    "defName": "G_SpooderWinged",
+    "name": "Паукообразный с крыльями",
+    "price": 1750,
+    "copy": "!pawn G_SpooderWinged"
+  },
+  {
+    "defName": "G_TailedWinged",
+    "name": "Хвостатый гуманоид с крыльями",
+    "price": 1750,
+    "copy": "!pawn G_TailedWinged"
+  },
+  {
+    "defName": "BS_HumanFouramed",
+    "name": "Человек с четырьмя руками",
+    "price": 1750,
+    "copy": "!pawn BS_HumanFouramed"
+  },
+  {
+    "defName": "BS_SixArmedHuman",
+    "name": "Шестирукий человек",
+    "price": 1750,
+    "copy": "!pawn BS_SixArmedHuman"
+  },
+  {
+    "defName": "BS_HumanoidWithWings",
+    "name": "гуманоид с крыльями",
+    "price": 1750,
+    "copy": "!pawn BS_HumanoidWithWings"
+  },
+  {
+    "defName": "BS_HumanoidWithTail",
+    "name": "гуманоид с хвостом",
+    "price": 1750,
+    "copy": "!pawn BS_HumanoidWithTail"
+  },
+  {
+    "defName": "BS_InsectoidHumanoid_FourArmed",
+    "name": "гуманоид, похожий на насекомое",
+    "price": 1500,
+    "copy": "!pawn BS_InsectoidHumanoid_FourArmed"
+  },
+  {
+    "defName": "BS_UrbMech",
+    "name": "механизатор",
+    "price": 2500,
+    "copy": "!pawn BS_UrbMech"
+  },
+  {
+    "defName": "BS_GluttonRace",
+    "name": "обжора",
+    "price": 1500,
+    "copy": "!pawn BS_GluttonRace"
+  },
+  {
+    "defName": "BS_JustAHead",
+    "name": "отделившаяся голова",
+    "price": 1750,
+    "copy": "!pawn BS_JustAHead"
+  },
+  {
+    "defName": "BS_Naga",
+    "name": "существо, похожее на змею",
+    "price": 1750,
+    "copy": "!pawn BS_Naga"
+  },
+  {
+    "defName": "BS_Centaur",
+    "name": "центауроид",
+    "price": 1750,
+    "copy": "!pawn BS_Centaur"
+  },
+  {
+    "defName": "Human",
+    "name": "человек",
+    "price": 1750,
+    "copy": "!pawn Human"
+  },
+  {
+    "defName": "Dummy",
+    "name": "человек",
+    "price": 1750,
+    "copy": "!pawn Dummy"
+  },
+  {
+    "defName": "BS_SpiderPersonRace",
+    "name": "человек-паук",
+    "price": 1750,
+    "copy": "!pawn BS_SpiderPersonRace"
+  },
+  {
+    "defName": "BS_Marlith",
+    "name": "шестирукий змеечеловек",
+    "price": 2000,
+    "copy": "!pawn BS_Marlith"
+  }
+]
