@@ -14,7 +14,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!givecoins",
-    "usage": "!givecoins"
+    "usage": "!givecoins",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "GiveKarma",
@@ -31,7 +33,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!givekarma",
-    "usage": "!givekarma"
+    "usage": "!givekarma",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "SetKarma",
@@ -48,7 +52,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!setkarma",
-    "usage": "!setkarma"
+    "usage": "!setkarma",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "ToggleStore",
@@ -65,7 +71,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!togglestore",
-    "usage": "!togglestore"
+    "usage": "!togglestore",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "FixAllPawns",
@@ -82,7 +90,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!fixallpawns",
-    "usage": "!fixallpawns"
+    "usage": "!fixallpawns",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "CleanLootboxes",
@@ -99,7 +109,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!cleanlootboxes",
-    "usage": "!cleanlootboxes"
+    "usage": "!cleanlootboxes",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "CleanViewers",
@@ -116,7 +128,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!cleanviewers",
-    "usage": "!cleanviewers"
+    "usage": "!cleanviewers",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "RBan",
@@ -133,7 +147,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!rban",
-    "usage": "!rban"
+    "usage": "!rban",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "RUnban",
@@ -150,7 +166,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!runban",
-    "usage": "!runban"
+    "usage": "!runban",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "RTo",
@@ -167,7 +185,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!rto",
-    "usage": "!rto"
+    "usage": "!rto",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "SetAlias",
@@ -184,7 +204,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!setalias",
-    "usage": "!setalias"
+    "usage": "!setalias",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "EnableCommand",
@@ -201,7 +223,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!enable",
-    "usage": "!enable"
+    "usage": "!enable",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "DisableCommand",
@@ -218,7 +242,9 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!disable",
-    "usage": "!disable"
+    "usage": "!disable",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "Trait",
@@ -235,7 +261,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!trait",
-    "usage": "!trait <черта>"
+    "usage": "!trait <черта>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "AddTrait",
@@ -252,7 +282,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!addtrait",
-    "usage": "!addtrait <черта>"
+    "usage": "!addtrait <черта>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "RemoveTrait",
@@ -269,7 +303,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!removetrait",
-    "usage": "!removetrait <черта>"
+    "usage": "!removetrait <черта>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "ReplaceTrait",
@@ -286,7 +324,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!replacetrait",
-    "usage": "!replacetrait <убрать> <добавить>"
+    "usage": "!replacetrait <убрать> <добавить>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "SetTraits",
@@ -303,7 +345,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!settraits",
-    "usage": "!settraits <черта> <черта>"
+    "usage": "!settraits <черта> <черта>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "Factions",
@@ -320,7 +366,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!factions",
-    "usage": "!factions"
+    "usage": "!factions",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Colonists",
@@ -337,7 +385,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!colonists",
-    "usage": "!colonists"
+    "usage": "!colonists",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Storyteller",
@@ -354,7 +404,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!storyteller",
-    "usage": "!storyteller"
+    "usage": "!storyteller",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Storage",
@@ -371,7 +423,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!storage",
-    "usage": "!storage <предмет>"
+    "usage": "!storage <предмет>",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "ShuffleChildhood",
@@ -388,7 +442,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!shufflechildhood",
-    "usage": "!shufflechildhood"
+    "usage": "!shufflechildhood",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "ShuffleAdulthood",
@@ -405,7 +463,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!shuffleadulthood",
-    "usage": "!shuffleadulthood"
+    "usage": "!shuffleadulthood",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "JoinRaid",
@@ -422,7 +484,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!joinraid",
-    "usage": "!joinraid"
+    "usage": "!joinraid",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "bal",
@@ -439,7 +505,9 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!bal",
-    "usage": "!bal"
+    "usage": "!bal",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "KarmaSettings",
@@ -456,7 +524,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!karmasettings",
-    "usage": "!karmasettings"
+    "usage": "!karmasettings",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "WhatIsKarma",
@@ -473,7 +543,9 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!whatiskarma",
-    "usage": "!whatiskarma"
+    "usage": "!whatiskarma",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "OpenLootBox",
@@ -490,7 +562,9 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!openlootbox",
-    "usage": "!openlootbox"
+    "usage": "!openlootbox",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "GiftCoins",
@@ -507,7 +581,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!giftcoins",
-    "usage": "!giftcoins"
+    "usage": "!giftcoins",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "Buy",
@@ -524,7 +600,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!buy",
-    "usage": "!buy <предмет> [количество]"
+    "usage": "!buy <предмет> [количество]",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "Pawn",
@@ -541,7 +619,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!pawn",
-    "usage": "!pawn [раса] [ксенотип] [пол] [возраст]"
+    "usage": "!pawn [раса] [ксенотип] [пол] [возраст]",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "Use",
@@ -558,7 +640,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!use",
-    "usage": "!use <предмет> [количество]"
+    "usage": "!use <предмет> [количество]",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "Equip",
@@ -575,7 +661,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!equip",
-    "usage": "!equip <предмет>"
+    "usage": "!equip <предмет>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "Wear",
@@ -592,7 +682,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!wear",
-    "usage": "!wear <предмет>"
+    "usage": "!wear <предмет>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "Backpack",
@@ -609,7 +703,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!backpack",
-    "usage": "!backpack <предмет>"
+    "usage": "!backpack <предмет>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "Surgery",
@@ -626,7 +724,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!surgery",
-    "usage": "!surgery <имплант>"
+    "usage": "!surgery <имплант>",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "Event",
@@ -643,7 +745,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!event",
-    "usage": "!event <событие>"
+    "usage": "!event <событие>",
+    "category": "world",
+    "categoryRu": "События и мир"
   },
   {
     "defName": "Weather",
@@ -660,7 +764,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!weather",
-    "usage": "!weather <погода>"
+    "usage": "!weather <погода>",
+    "category": "world",
+    "categoryRu": "События и мир"
   },
   {
     "defName": "MilitaryAid",
@@ -677,7 +783,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!militaryaid",
-    "usage": "!militaryaid"
+    "usage": "!militaryaid",
+    "category": "world",
+    "categoryRu": "События и мир"
   },
   {
     "defName": "Raid",
@@ -694,7 +802,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!raid",
-    "usage": "!raid"
+    "usage": "!raid",
+    "category": "world",
+    "categoryRu": "События и мир"
   },
   {
     "defName": "RaidInfo",
@@ -711,7 +821,9 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!raidinfo",
-    "usage": "!raidinfo"
+    "usage": "!raidinfo",
+    "category": "world",
+    "categoryRu": "События и мир"
   },
   {
     "defName": "PurchaseList",
@@ -728,7 +840,9 @@
     "cooldown": 1,
     "moderator": false,
     "copy": "!purchaselist",
-    "usage": "!purchaselist"
+    "usage": "!purchaselist",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "PriceCheck",
@@ -745,7 +859,9 @@
     "cooldown": 1,
     "moderator": false,
     "copy": "!pricecheck",
-    "usage": "!pricecheck <предмет>"
+    "usage": "!pricecheck <предмет>",
+    "category": "economy",
+    "categoryRu": "Экономика и магазин"
   },
   {
     "defName": "help",
@@ -762,7 +878,9 @@
     "cooldown": 1,
     "moderator": false,
     "copy": "!help",
-    "usage": "!help"
+    "usage": "!help",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "commands",
@@ -779,7 +897,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!commands",
-    "usage": "!commands"
+    "usage": "!commands",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Lookup",
@@ -796,7 +916,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!lookup",
-    "usage": "!lookup item <название>"
+    "usage": "!lookup item <название>",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Research",
@@ -813,7 +935,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!research",
-    "usage": "!research"
+    "usage": "!research",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Study",
@@ -830,7 +954,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!study",
-    "usage": "!study"
+    "usage": "!study",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Anomaly",
@@ -847,7 +973,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!anomaly",
-    "usage": "!anomaly"
+    "usage": "!anomaly",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "ModInfo",
@@ -864,7 +992,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!modinfo",
-    "usage": "!modinfo"
+    "usage": "!modinfo",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "ModSettings",
@@ -881,7 +1011,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!modsettings",
-    "usage": "!modsettings"
+    "usage": "!modsettings",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "Wealth",
@@ -898,7 +1030,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!wealth",
-    "usage": "!wealth"
+    "usage": "!wealth",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "PawnCheck",
@@ -915,7 +1049,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!pawncheck",
-    "usage": "!pawncheck"
+    "usage": "!pawncheck",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "MyPawn",
@@ -932,7 +1070,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!mypawn",
-    "usage": "!mypawn"
+    "usage": "!mypawn",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "Leave",
@@ -949,7 +1091,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!leave",
-    "usage": "!leave"
+    "usage": "!leave",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "RescueMe",
@@ -966,7 +1112,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!rescueme",
-    "usage": "!rescueme"
+    "usage": "!rescueme",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "RevivePawn",
@@ -983,7 +1133,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!revivepawn",
-    "usage": "!revivepawn"
+    "usage": "!revivepawn",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "HealPawn",
@@ -1000,7 +1154,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!healpawn",
-    "usage": "!healpawn"
+    "usage": "!healpawn",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_gear",
+    "subCategoryRu": "Экипировка и лечение"
   },
   {
     "defName": "Dye",
@@ -1017,7 +1175,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!dye",
-    "usage": "!dye"
+    "usage": "!dye",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "SetFavoriteColor",
@@ -1034,7 +1196,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!setfavoritecolor",
-    "usage": "!setfavoritecolor"
+    "usage": "!setfavoritecolor",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "Passion",
@@ -1051,7 +1217,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!passion",
-    "usage": "!passion"
+    "usage": "!passion",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "Races",
@@ -1068,7 +1238,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!races",
-    "usage": "!races"
+    "usage": "!races",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "Xenotypes",
@@ -1085,7 +1259,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!xenotypes",
-    "usage": "!xenotypes"
+    "usage": "!xenotypes",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_build",
+    "subCategoryRu": "Внешность, черты и навыки"
   },
   {
     "defName": "JoinQueue",
@@ -1102,7 +1280,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!joinqueue",
-    "usage": "!joinqueue"
+    "usage": "!joinqueue",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "leavequeue",
@@ -1119,7 +1301,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!leavequeue",
-    "usage": "!leavequeue"
+    "usage": "!leavequeue",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "queuestatus",
@@ -1136,7 +1322,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!queuestatus",
-    "usage": "!queuestatus"
+    "usage": "!queuestatus",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "acceptpawn",
@@ -1153,7 +1343,11 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!acceptpawn",
-    "usage": "!acceptpawn"
+    "usage": "!acceptpawn",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_core",
+    "subCategoryRu": "Создание и статус"
   },
   {
     "defName": "chitchat",
@@ -1170,7 +1364,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!chitchat",
-    "usage": "!chitchat"
+    "usage": "!chitchat",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "deeptalk",
@@ -1187,7 +1385,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!deeptalk",
-    "usage": "!deeptalk"
+    "usage": "!deeptalk",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "insult",
@@ -1204,7 +1406,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!insult",
-    "usage": "!insult"
+    "usage": "!insult",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "flirt",
@@ -1221,7 +1427,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!flirt",
-    "usage": "!flirt"
+    "usage": "!flirt",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "reassure",
@@ -1238,7 +1448,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!reassure",
-    "usage": "!reassure"
+    "usage": "!reassure",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "nuzzle",
@@ -1255,7 +1469,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!nuzzle",
-    "usage": "!nuzzle"
+    "usage": "!nuzzle",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "animalchat",
@@ -1272,7 +1490,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!animalchat",
-    "usage": "!animalchat"
+    "usage": "!animalchat",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "marry",
@@ -1289,7 +1511,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!marry",
-    "usage": "!marry"
+    "usage": "!marry",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "buildrapport",
@@ -1306,7 +1532,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!buildrapport",
-    "usage": "!buildrapport"
+    "usage": "!buildrapport",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "convert",
@@ -1323,7 +1553,11 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!convert",
-    "usage": "!convert"
+    "usage": "!convert",
+    "category": "pawn",
+    "categoryRu": "Моя пешка",
+    "subCategory": "pawn_social",
+    "subCategoryRu": "Общение и отношения"
   },
   {
     "defName": "hello",
@@ -1340,7 +1574,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!hello",
-    "usage": "!hello"
+    "usage": "!hello",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "CaptoLamia",
@@ -1357,7 +1593,9 @@
     "cooldown": 5,
     "moderator": false,
     "copy": "!CaptoLamia",
-    "usage": "!CaptoLamia"
+    "usage": "!CaptoLamia",
+    "category": "info",
+    "categoryRu": "Колония и справка"
   },
   {
     "defName": "ricsaichatbot",
@@ -1374,7 +1612,9 @@
     "cooldown": 8,
     "moderator": false,
     "copy": "!ricsaichatbot",
-    "usage": "!ricsaichatbot"
+    "usage": "!ricsaichatbot",
+    "category": "mod",
+    "categoryRu": "Модерация"
   },
   {
     "defName": "vote",
@@ -1391,7 +1631,9 @@
     "cooldown": 0,
     "moderator": false,
     "copy": "!vote",
-    "usage": "!vote"
+    "usage": "!vote",
+    "category": "world",
+    "categoryRu": "События и мир"
   },
   {
     "defName": "voteclose",
@@ -1408,6 +1650,8 @@
     "cooldown": 0,
     "moderator": true,
     "copy": "!voteclose",
-    "usage": "!voteclose"
+    "usage": "!voteclose",
+    "category": "mod",
+    "categoryRu": "Модерация"
   }
 ]
