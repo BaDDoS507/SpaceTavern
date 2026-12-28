@@ -1,0 +1,3854 @@
+[
+  {
+    "defName": "Mashed_Ashlands_BlightedAnimalEnters",
+    "name": "Болеющее животное",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_BlightedAnimalEnters"
+  },
+  {
+    "defName": "SupervolcanoExplosion",
+    "name": "Взрыв супервулкана",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event SupervolcanoExplosion"
+  },
+  {
+    "defName": "CAMechRaidMixed",
+    "name": "Вражеский рейд",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Caravan Adventures",
+    "copy": "!event CAMechRaidMixed"
+  },
+  {
+    "defName": "TurtleInvasion",
+    "name": "Вторжение черепах",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event TurtleInvasion"
+  },
+  {
+    "defName": "DA_TrollWander_Incident",
+    "name": "Голодные троли",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_TrollWander_Incident"
+  },
+  {
+    "defName": "AA_IncidentFungalHusk",
+    "name": "Грибные хаски",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentFungalHusk"
+  },
+  {
+    "defName": "CACaravanDamselInDistress",
+    "name": "Дама в Беде",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Caravan Adventures",
+    "copy": "!event CACaravanDamselInDistress"
+  },
+  {
+    "defName": "IrrigationConstruction",
+    "name": "Ирригационные работы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event IrrigationConstruction"
+  },
+  {
+    "defName": "AA_IncidentSummitCrab",
+    "name": "Краб Рейв",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentSummitCrab"
+  },
+  {
+    "defName": "AA_IncidentStalkingArcticLion",
+    "name": "Ледяной лев",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentStalkingArcticLion"
+  },
+  {
+    "defName": "IceStorm",
+    "name": "Ледяной шторм",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event IceStorm"
+  },
+  {
+    "defName": "AA_Eclipse",
+    "name": "Механитовое затмение",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_Eclipse"
+  },
+  {
+    "defName": "GorehulkAssault",
+    "name": "Нападение кровавых туш",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event GorehulkAssault"
+  },
+  {
+    "defName": "RatInfestation",
+    "name": "Нашествие крыс",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event RatInfestation"
+  },
+  {
+    "defName": "CAUnusualInfestation",
+    "name": "Необычные жуки",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Caravan Adventures",
+    "copy": "!event CAUnusualInfestation"
+  },
+  {
+    "defName": "DA_TrollBurrow_Incident",
+    "name": "Нора тролля",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_TrollBurrow_Incident"
+  },
+  {
+    "defName": "MFI_PirateExtortion",
+    "name": "Пиратское вымогательство",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_PirateExtortion"
+  },
+  {
+    "defName": "VSE_Reinforcements",
+    "name": "Подкрепление",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Expanded Framework",
+    "copy": "!event VSE_Reinforcements"
+  },
+  {
+    "defName": "PsyStorm",
+    "name": "Пси шторм",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event PsyStorm"
+  },
+  {
+    "defName": "RandomShipCrashIncident",
+    "name": "Рандомный отсек",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Crash Landing",
+    "copy": "!event RandomShipCrashIncident"
+  },
+  {
+    "defName": "Mashed_Ashlands_CliffRacerSwarm",
+    "name": "Рой Скальный Наездников",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_CliffRacerSwarm"
+  },
+  {
+    "defName": "RoadConstruction",
+    "name": "Строительство дороги",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event RoadConstruction"
+  },
+  {
+    "defName": "ArtificialChannelConstruction",
+    "name": "Строительство канала",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event ArtificialChannelConstruction"
+  },
+  {
+    "defName": "DA_MigratingRockTroll",
+    "name": "Тролль",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_MigratingRockTroll"
+  },
+  {
+    "defName": "AA_Incident_BlackHive",
+    "name": "Черный улей",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_Incident_BlackHive"
+  },
+  {
+    "defName": "AnimalInsanitySingle",
+    "name": "агрессивное животное",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event AnimalInsanitySingle"
+  },
+  {
+    "defName": "ManhunterPack",
+    "name": "агрессивные животные",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event ManhunterPack"
+  },
+  {
+    "defName": "ManhunterPackPurple",
+    "name": "агрессивные животные",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event ManhunterPackPurple"
+  },
+  {
+    "defName": "DA_TrollOutbreak_Incident",
+    "name": "бледный бич",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_TrollOutbreak_Incident"
+  },
+  {
+    "defName": "CropBlight",
+    "name": "болезнь растений",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event CropBlight"
+  },
+  {
+    "defName": "VFEI_RoamingInsectoids",
+    "name": "бродячие инсектоиды",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_RoamingInsectoids"
+  },
+  {
+    "defName": "RaidOnArrivalSW",
+    "name": "вражеский рейд",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event RaidOnArrivalSW"
+  },
+  {
+    "defName": "VolcanicWinter",
+    "name": "вулканическая зима",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event VolcanicWinter"
+  },
+  {
+    "defName": "VolcanicDebris",
+    "name": "вулканический выброс",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event VolcanicDebris"
+  },
+  {
+    "defName": "VolcanicAsh",
+    "name": "вулканический пепел",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event VolcanicAsh"
+  },
+  {
+    "defName": "Flashstorm",
+    "name": "грозовой шторм",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Flashstorm"
+  },
+  {
+    "defName": "WarpedObelisk_Duplicator",
+    "name": "деформированный обелиск",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event WarpedObelisk_Duplicator"
+  },
+  {
+    "defName": "DMSRC_Sabotage",
+    "name": "диверсия",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "The Dead Man's Switch - Renegade Clan",
+    "copy": "!event DMSRC_Sabotage"
+  },
+  {
+    "defName": "GillRot",
+    "name": "жаброгниль",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event GillRot"
+  },
+  {
+    "defName": "HeatWave",
+    "name": "жара",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event HeatWave"
+  },
+  {
+    "defName": "ColdSnap",
+    "name": "заморозки",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event ColdSnap"
+  },
+  {
+    "defName": "VFEI_InfestedChunkCrash",
+    "name": "зараженные обломки",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_InfestedChunkCrash"
+  },
+  {
+    "defName": "VFEI_InfestedModuleCrash",
+    "name": "зараженный модуль корабля",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_InfestedModuleCrash"
+  },
+  {
+    "defName": "VFEI_InfestedPartCrash",
+    "name": "зараженный обломок",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_InfestedPartCrash"
+  },
+  {
+    "defName": "Ambush",
+    "name": "засада",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Ambush"
+  },
+  {
+    "defName": "Drought",
+    "name": "засуха",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event Drought"
+  },
+  {
+    "defName": "VEE_Drought",
+    "name": "засуха",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Drought"
+  },
+  {
+    "defName": "Eclipse",
+    "name": "затмение",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Eclipse"
+  },
+  {
+    "defName": "LavaEmergence",
+    "name": "извержение лавы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event LavaEmergence"
+  },
+  {
+    "defName": "WarpedObelisk_Mutator",
+    "name": "изогнутый обелиск",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event WarpedObelisk_Mutator"
+  },
+  {
+    "defName": "ProblemCauser",
+    "name": "источник угрозы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Royalty",
+    "copy": "!event ProblemCauser"
+  },
+  {
+    "defName": "NoxiousHaze",
+    "name": "кислотный смог",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Biotech",
+    "copy": "!event NoxiousHaze"
+  },
+  {
+    "defName": "VEE_SpaceBattle",
+    "name": "космическая битва",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_SpaceBattle"
+  },
+  {
+    "defName": "WarpedObelisk_Abductor",
+    "name": "кривой обелиск",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event WarpedObelisk_Abductor"
+  },
+  {
+    "defName": "BloodRain",
+    "name": "кровавый дождь",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event BloodRain"
+  },
+  {
+    "defName": "AnimalInsanityMass",
+    "name": "массовая агрессия животных",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event AnimalInsanityMass"
+  },
+  {
+    "defName": "AnimalInsanityMassPurple",
+    "name": "массовая агрессия животных",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event AnimalInsanityMassPurple"
+  },
+  {
+    "defName": "Mashed_Ashlands_MiasmicEruption",
+    "name": "миазматический выброс",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_MiasmicEruption"
+  },
+  {
+    "defName": "RaidEnemyPurple",
+    "name": "налёт ледникового периода",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event RaidEnemyPurple"
+  },
+  {
+    "defName": "FleshbeastAttack",
+    "name": "нападение биошматов",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event FleshbeastAttack"
+  },
+  {
+    "defName": "ManhunterAmbush",
+    "name": "нападение животных",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event ManhunterAmbush"
+  },
+  {
+    "defName": "DevourerAssault",
+    "name": "нападение пожирателей",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event DevourerAssault"
+  },
+  {
+    "defName": "DevourerWaterAssault",
+    "name": "нападение пожирателей",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event DevourerWaterAssault"
+  },
+  {
+    "defName": "ChimeraAssault",
+    "name": "нападение химер",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event ChimeraAssault"
+  },
+  {
+    "defName": "ShamblerAssault",
+    "name": "нападение шамблеров",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event ShamblerAssault"
+  },
+  {
+    "defName": "Infestation",
+    "name": "насекомые",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Infestation"
+  },
+  {
+    "defName": "WastepackInfestation",
+    "name": "насекомые учуяли отходы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Biotech",
+    "copy": "!event WastepackInfestation"
+  },
+  {
+    "defName": "UnnaturalDarkness",
+    "name": "неестественная темнота",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event UnnaturalDarkness"
+  },
+  {
+    "defName": "VFEI_BurrowSiege",
+    "name": "норы насекомых",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_BurrowSiege"
+  },
+  {
+    "defName": "Nociosphere",
+    "name": "ноциосфера",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event Nociosphere"
+  },
+  {
+    "defName": "InsectHiveDropSW",
+    "name": "обломки зараженного корабля",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event InsectHiveDropSW"
+  },
+  {
+    "defName": "OrbitalDebris",
+    "name": "орбитальный мусор",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event OrbitalDebris"
+  },
+  {
+    "defName": "PsychicRitualSiege",
+    "name": "осада псионического ритуала",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event PsychicRitualSiege"
+  },
+  {
+    "defName": "HuntingPartyArrivalSW",
+    "name": "охотничья группа",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event HuntingPartyArrivalSW"
+  },
+  {
+    "defName": "DeathPall",
+    "name": "пелена смерти",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event DeathPall"
+  },
+  {
+    "defName": "LavaFlow",
+    "name": "поток лавы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Odyssey",
+    "copy": "!event LavaFlow"
+  },
+  {
+    "defName": "HateChanters",
+    "name": "поющие гимн злобы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event HateChanters"
+  },
+  {
+    "defName": "RevenantEmergence",
+    "name": "появление ревенанта",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event RevenantEmergence"
+  },
+  {
+    "defName": "SightstealerArrival",
+    "name": "приближение взглядокрадов",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event SightstealerArrival"
+  },
+  {
+    "defName": "PsychicEmitterAnimalInsanitySW",
+    "name": "пси-сигнал вызвал ярость у животных",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event PsychicEmitterAnimalInsanitySW"
+  },
+  {
+    "defName": "PsychicEmitterActivationSW",
+    "name": "пси-эмиттер активирован",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event PsychicEmitterActivationSW"
+  },
+  {
+    "defName": "FrenziedAnimals",
+    "name": "разъярённые животные",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event FrenziedAnimals"
+  },
+  {
+    "defName": "Revenant",
+    "name": "ревенант",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event Revenant"
+  },
+  {
+    "defName": "VFEI_LargeInfestation",
+    "name": "рой насекомых",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_LargeInfestation"
+  },
+  {
+    "defName": "SightstealerSwarm",
+    "name": "свора взглядокрадов",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event SightstealerSwarm"
+  },
+  {
+    "defName": "ShamblerSwarm",
+    "name": "свора шамблеров",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event ShamblerSwarm"
+  },
+  {
+    "defName": "ShamblerSwarmAnimals",
+    "name": "свора шамблеров",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event ShamblerSwarmAnimals"
+  },
+  {
+    "defName": "SmallShamblerSwarm",
+    "name": "свора шамблеров",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event SmallShamblerSwarm"
+  },
+  {
+    "defName": "FleshmassHeart",
+    "name": "сердце биомассы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event FleshmassHeart"
+  },
+  {
+    "defName": "SolarFlare",
+    "name": "солнечная вспышка",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event SolarFlare"
+  },
+  {
+    "defName": "ToxicFallout",
+    "name": "токсичные осадки",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event ToxicFallout"
+  },
+  {
+    "defName": "CaravanDemand",
+    "name": "требование платы",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event CaravanDemand"
+  },
+  {
+    "defName": "GhoulAttack",
+    "name": "упырь атакует",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event GhoulAttack"
+  },
+  {
+    "defName": "PitGate",
+    "name": "хтонические врата",
+    "price": 450,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Anomaly",
+    "copy": "!event PitGate"
+  },
+  {
+    "defName": "VGE_GravitationalAnomaly",
+    "name": "Гравитационная аномалия",
+    "price": 526,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_GravitationalAnomaly"
+  },
+  {
+    "defName": "VGE_SpaceDebris",
+    "name": "космический мусор",
+    "price": 526,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_SpaceDebris"
+  },
+  {
+    "defName": "DeathOfSun",
+    "name": "Гибель звезды",
+    "price": 599,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event DeathOfSun"
+  },
+  {
+    "defName": "GlobalWarming",
+    "name": "Глобальное потепление",
+    "price": 599,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalWarming"
+  },
+  {
+    "defName": "GlobalCooling",
+    "name": "Глобальное похолодание",
+    "price": 599,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalCooling"
+  },
+  {
+    "defName": "VGE_SpaceSolarFlare",
+    "name": "Вспышка",
+    "price": 605,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_SpaceSolarFlare"
+  },
+  {
+    "defName": "VGE_MicrometeorStorm",
+    "name": "шторм микрометеороидов",
+    "price": 605,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_MicrometeorStorm"
+  },
+  {
+    "defName": "LE_Disease_BionicPlague",
+    "name": "бионическая чума",
+    "price": 665,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_Disease_BionicPlague"
+  },
+  {
+    "defName": "LE_Disease_DancingPlague",
+    "name": "танцевальная чума",
+    "price": 665,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_Disease_DancingPlague"
+  },
+  {
+    "defName": "LE_PsychicAggression",
+    "name": "Агрессия",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PsychicAggression"
+  },
+  {
+    "defName": "VGE_AsteroidShower",
+    "name": "Астероидный дождь",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_AsteroidShower"
+  },
+  {
+    "defName": "LE_GravityHigh",
+    "name": "Высокая гравитация",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_GravityHigh"
+  },
+  {
+    "defName": "LE_DrySpell",
+    "name": "Затишье",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_DrySpell"
+  },
+  {
+    "defName": "LE_MagneticDisruption",
+    "name": "Магнитная нестабильность",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MagneticDisruption"
+  },
+  {
+    "defName": "LE_ScandalousInsult",
+    "name": "Оскорбление",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ScandalousInsult"
+  },
+  {
+    "defName": "VGE_EscapePodCrash",
+    "name": "Отсек заключенных",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_EscapePodCrash"
+  },
+  {
+    "defName": "VGE_DustCloud",
+    "name": "Пыльное облако",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_DustCloud"
+  },
+  {
+    "defName": "LE_FrayedWires",
+    "name": "Старая проводка",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_FrayedWires"
+  },
+  {
+    "defName": "VGE_ToxicDustCloud",
+    "name": "Токсичное облако",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_ToxicDustCloud"
+  },
+  {
+    "defName": "LE_EconomicDepression",
+    "name": "Экономическая депрессия",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_EconomicDepression"
+  },
+  {
+    "defName": "LE_AtmosphericHallucinogen",
+    "name": "атмосферный галлюциноген",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_AtmosphericHallucinogen"
+  },
+  {
+    "defName": "LE_DielectricInterference",
+    "name": "диэлектрическая интерференция",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_DielectricInterference"
+  },
+  {
+    "defName": "LE_DimensionalJitter",
+    "name": "нестабильность",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_DimensionalJitter"
+  },
+  {
+    "defName": "LE_ResearchSetback",
+    "name": "неудача в исследованиях",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ResearchSetback"
+  },
+  {
+    "defName": "LE_PowerDrain",
+    "name": "разрядка электросети",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PowerDrain"
+  },
+  {
+    "defName": "LE_SubatomicTurbulence",
+    "name": "субатомная турбулентность",
+    "price": 684,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_SubatomicTurbulence"
+  },
+  {
+    "defName": "ShuttleCrashed",
+    "name": "Крушение шатла",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vehicle Framework",
+    "copy": "!event ShuttleCrashed"
+  },
+  {
+    "defName": "Disease_Abasia",
+    "name": "абазия",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Royalty",
+    "copy": "!event Disease_Abasia"
+  },
+  {
+    "defName": "VFEI_HordeWaveRaid",
+    "name": "волна насекомых",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Factions Expanded - Insectoids 2",
+    "copy": "!event VFEI_HordeWaveRaid"
+  },
+  {
+    "defName": "Disease_FibrousMechanites",
+    "name": "волоконные механиты",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_FibrousMechanites"
+  },
+  {
+    "defName": "Disease_BloodRot",
+    "name": "гнилокровие",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Royalty",
+    "copy": "!event Disease_BloodRot"
+  },
+  {
+    "defName": "Disease_Flu",
+    "name": "грипп",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_Flu"
+  },
+  {
+    "defName": "Disease_AnimalFlu",
+    "name": "грипп",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_AnimalFlu"
+  },
+  {
+    "defName": "Disease_GutWorms",
+    "name": "кишечные черви",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_GutWorms"
+  },
+  {
+    "defName": "Disease_Malaria",
+    "name": "малярия",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_Malaria"
+  },
+  {
+    "defName": "BMT_Disease_Mutapox",
+    "name": "мутапокс",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Biomes! Polluted Lands",
+    "copy": "!event BMT_Disease_Mutapox"
+  },
+  {
+    "defName": "Disease_MuscleParasites",
+    "name": "мышечные паразиты",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_MuscleParasites"
+  },
+  {
+    "defName": "Disease_OrganDecay",
+    "name": "распад органа",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_OrganDecay"
+  },
+  {
+    "defName": "Disease_SensoryMechanites",
+    "name": "сенсо́рные механиты",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_SensoryMechanites"
+  },
+  {
+    "defName": "Mashed_Ashlands_BlightedCaravanAmbush",
+    "name": "слепые животные",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_BlightedCaravanAmbush"
+  },
+  {
+    "defName": "Disease_SleepingSickness",
+    "name": "сонная болезнь",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_SleepingSickness"
+  },
+  {
+    "defName": "Disease_Plague",
+    "name": "чума",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_Plague"
+  },
+  {
+    "defName": "Disease_AnimalPlague",
+    "name": "чума",
+    "price": 750,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event Disease_AnimalPlague"
+  },
+  {
+    "defName": "LE_ForceWeather_BlindFog",
+    "name": "Густой туман",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_BlindFog"
+  },
+  {
+    "defName": "LE_ForceWeather_Blizzard",
+    "name": "Метель",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Blizzard"
+  },
+  {
+    "defName": "LE_ForceWeather_Sandstorm",
+    "name": "Песчаная буря",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Sandstorm"
+  },
+  {
+    "defName": "LE_ForceWeather_TorrentialRain",
+    "name": "Проливной дождь",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_TorrentialRain"
+  },
+  {
+    "defName": "LE_ForceWeather_SnowHard",
+    "name": "Снегопад",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_SnowHard"
+  },
+  {
+    "defName": "LE_ForceWeather_DryThunderstorm",
+    "name": "Сухой шторм",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_DryThunderstorm"
+  },
+  {
+    "defName": "LE_ForceWeather_ToxRain",
+    "name": "Токсичный дождь",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_ToxRain"
+  },
+  {
+    "defName": "LE_ForceWeather_FoggyRain",
+    "name": "Туманный дождь",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_FoggyRain"
+  },
+  {
+    "defName": "LE_ForceWeather_RainyThunderstorm",
+    "name": "Шторм",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_RainyThunderstorm"
+  },
+  {
+    "defName": "Mashed_Ashlands_VolcanolessAshStormBlighted",
+    "name": "заражённая пепельная буря",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_VolcanolessAshStormBlighted"
+  },
+  {
+    "defName": "Mashed_Ashlands_VolcanolessAshStormMetallic",
+    "name": "металлическая пепельная буря",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_VolcanolessAshStormMetallic"
+  },
+  {
+    "defName": "Mashed_Ashlands_VolcanolessAshStorm",
+    "name": "пепельная буря",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_VolcanolessAshStorm"
+  },
+  {
+    "defName": "LE_EmberFallout",
+    "name": "разлет искр",
+    "price": 787,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_EmberFallout"
+  },
+  {
+    "defName": "LE_Mimic",
+    "name": "Мимик",
+    "price": 958,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_Mimic"
+  },
+  {
+    "defName": "VEE_TornadoAlley",
+    "name": "смерч",
+    "price": 958,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_TornadoAlley"
+  },
+  {
+    "defName": "DefoliatorShipPartCrash",
+    "name": "корабль дефолиатор",
+    "price": 1000,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event DefoliatorShipPartCrash"
+  },
+  {
+    "defName": "PsychicEmanatorShipPartCrash",
+    "name": "пси-корабль",
+    "price": 1000,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Core",
+    "copy": "!event PsychicEmanatorShipPartCrash"
+  },
+  {
+    "defName": "VEE_ManhunterSingleArrival",
+    "name": "Бешенство",
+    "price": 1341,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_ManhunterSingleArrival"
+  },
+  {
+    "defName": "LE_RaidEnemy_SanguophageHunter",
+    "name": "Вампир",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_RaidEnemy_SanguophageHunter"
+  },
+  {
+    "defName": "LE_TurretMalfunction",
+    "name": "Взлом",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_TurretMalfunction"
+  },
+  {
+    "defName": "LE_CargoPodsWastepack",
+    "name": "Груз",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_CargoPodsWastepack"
+  },
+  {
+    "defName": "LE_InterdictionPoint",
+    "name": "Запретная точка",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_InterdictionPoint"
+  },
+  {
+    "defName": "LE_ShipCrash",
+    "name": "Крушение корабля",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ShipCrash"
+  },
+  {
+    "defName": "LE_MigratingForests",
+    "name": "Мигрирующие леса",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MigratingForests"
+  },
+  {
+    "defName": "LE_MedicineSpoiled",
+    "name": "Порча медикаментов",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MedicineSpoiled"
+  },
+  {
+    "defName": "VEE_VisitorGroupRaid",
+    "name": "Посетители",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_VisitorGroupRaid"
+  },
+  {
+    "defName": "FFF_ScoutedRaidExample",
+    "name": "Пристрелка",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Fortified Features Framework",
+    "copy": "!event FFF_ScoutedRaidExample"
+  },
+  {
+    "defName": "LE_FireSupportBase",
+    "name": "Станция огневой поддержки",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_FireSupportBase"
+  },
+  {
+    "defName": "LE_RiseTrees",
+    "name": "восстание деревьев",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_RiseTrees"
+  },
+  {
+    "defName": "LE_ForwardOperatingBase",
+    "name": "передовая оперативная база",
+    "price": 1800,
+    "karma": "Bad",
+    "karmaRu": "Опасное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForwardOperatingBase"
+  },
+  {
+    "defName": "GlobalWarmingMinor",
+    "name": "Глобальное потепление",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalWarmingMinor"
+  },
+  {
+    "defName": "LE_RatInfestation",
+    "name": "Да я крыса",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Leo - Events",
+    "copy": "!event LE_RatInfestation"
+  },
+  {
+    "defName": "InfestationPurple",
+    "name": "Жуки",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event InfestationPurple"
+  },
+  {
+    "defName": "GlobalCoolingMinor",
+    "name": "Незначительное глобальное похолодание",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalCoolingMinor"
+  },
+  {
+    "defName": "LE_RiseTreesInitial",
+    "name": "Рост деревьев",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Leo - Events",
+    "copy": "!event LE_RiseTreesInitial"
+  },
+  {
+    "defName": "GlobalWarmingMajor",
+    "name": "Сильное глобальное потепление",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalWarmingMajor"
+  },
+  {
+    "defName": "GlobalCoolingMajor",
+    "name": "Сильное глобальное похолодание",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalCoolingMajor"
+  },
+  {
+    "defName": "GlobalWarmingMedium",
+    "name": "Умеренное глобальное потепление",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalWarmingMedium"
+  },
+  {
+    "defName": "GlobalCoolingMedium",
+    "name": "Умеренное глобальное похолодание",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Cybranian - Events",
+    "copy": "!event GlobalCoolingMedium"
+  },
+  {
+    "defName": "VGE_SpaceInfestation",
+    "name": "заражение из космоса",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Vanilla Gravship Expanded - Chapter 2",
+    "copy": "!event VGE_SpaceInfestation"
+  },
+  {
+    "defName": "VEE_Infestation",
+    "name": "насекомые",
+    "price": 3000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_Infestation"
+  },
+  {
+    "defName": "Main_BigShipCrashIncident",
+    "name": "Крушение корабля",
+    "price": 5000,
+    "karma": "Doom",
+    "karmaRu": "Катастрофа",
+    "mod": "Crash Landing",
+    "copy": "!event Main_BigShipCrashIncident"
+  },
+  {
+    "defName": "Mashed_Ashlands_SiltStriderPasses",
+    "name": "Блуждающий Силтстрайдер",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_SiltStriderPasses"
+  },
+  {
+    "defName": "OldMan",
+    "name": "Брошенный старик",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event OldMan"
+  },
+  {
+    "defName": "MFI_Quest_PeaceTalks",
+    "name": "Война у нас на пороге?",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_Quest_PeaceTalks"
+  },
+  {
+    "defName": "MountainAir",
+    "name": "Горный воздух",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event MountainAir"
+  },
+  {
+    "defName": "RH2_FriendlyReinforcement",
+    "name": "Дружеская поддержка",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2_FriendlyReinforcement"
+  },
+  {
+    "defName": "MFI_BumperCropRequest",
+    "name": "Запрос на сбор урожая",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_BumperCropRequest"
+  },
+  {
+    "defName": "RH2_PodCrash_FOXHOUND",
+    "name": "Капсула лазутчика",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Metal Gear Solid",
+    "copy": "!event RH2_PodCrash_FOXHOUND"
+  },
+  {
+    "defName": "SeaAir",
+    "name": "Морской воздух",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event SeaAir"
+  },
+  {
+    "defName": "WorldMeteorite",
+    "name": "Падение метеорита",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event WorldMeteorite"
+  },
+  {
+    "defName": "ParadeOfPlanets",
+    "name": "Парад планет",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event ParadeOfPlanets"
+  },
+  {
+    "defName": "AlliesGift",
+    "name": "Подарок союзников",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event AlliesGift"
+  },
+  {
+    "defName": "ShipCrashSW",
+    "name": "Сигнал падающего корабля",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event ShipCrashSW"
+  },
+  {
+    "defName": "DeathOfDistantStar",
+    "name": "Смерть далекой звезды",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Cybranian - Events",
+    "copy": "!event DeathOfDistantStar"
+  },
+  {
+    "defName": "Mashed_Ashlands_SiltStriderCrossing",
+    "name": "Стоянка Силтстрайдер",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_SiltStriderCrossing"
+  },
+  {
+    "defName": "MFI_ReverseTradeRequest",
+    "name": "Торговый запрос",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_ReverseTradeRequest"
+  },
+  {
+    "defName": "BioluminescentSpores",
+    "name": "биолюминесцентные споры",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Odyssey",
+    "copy": "!event BioluminescentSpores"
+  },
+  {
+    "defName": "CreepJoinerJoin",
+    "name": "жуткий странник",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event CreepJoinerJoin"
+  },
+  {
+    "defName": "LostCityLGE",
+    "name": "заброшенный город",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event LostCityLGE"
+  },
+  {
+    "defName": "GiveQuest_Random",
+    "name": "задание",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event GiveQuest_Random"
+  },
+  {
+    "defName": "AmbrosiaSprout",
+    "name": "заросли амброзии",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event AmbrosiaSprout"
+  },
+  {
+    "defName": "InterceptedMessageLGE",
+    "name": "координаты схрона",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event InterceptedMessageLGE"
+  },
+  {
+    "defName": "RefugeePodCrash",
+    "name": "крушение капсулы",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event RefugeePodCrash"
+  },
+  {
+    "defName": "AmbrosiaAnimalsLGE",
+    "name": "куст амброзии",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event AmbrosiaAnimalsLGE"
+  },
+  {
+    "defName": "QuestDoctorRequestSW",
+    "name": "необходима медицинская помощь",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event QuestDoctorRequestSW"
+  },
+  {
+    "defName": "NewSettlementLGE",
+    "name": "новое поселение",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event NewSettlementLGE"
+  },
+  {
+    "defName": "QuestResearchRequestSW",
+    "name": "нужен учёный",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event QuestResearchRequestSW"
+  },
+  {
+    "defName": "ThrumboSightingSW",
+    "name": "обнаружены трумбо",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event ThrumboSightingSW"
+  },
+  {
+    "defName": "HuntingLodgeOppSW",
+    "name": "охотничья заимка",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event HuntingLodgeOppSW"
+  },
+  {
+    "defName": "Quest_PristineRuins",
+    "name": "поблизости обнаружены руины",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Real Ruins",
+    "copy": "!event Quest_PristineRuins"
+  },
+  {
+    "defName": "Aurora",
+    "name": "полярное сияние",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event Aurora"
+  },
+  {
+    "defName": "WandererJoin",
+    "name": "пополнение",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event WandererJoin"
+  },
+  {
+    "defName": "WandererJoinAbasia",
+    "name": "пополнение",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Royalty",
+    "copy": "!event WandererJoinAbasia"
+  },
+  {
+    "defName": "VEE_WandererJoinsTraitor",
+    "name": "пополнение",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_WandererJoinsTraitor"
+  },
+  {
+    "defName": "ShipCoreStartupLGE",
+    "name": "пуск реактора",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event ShipCoreStartupLGE"
+  },
+  {
+    "defName": "GiveQuest_WorkSite",
+    "name": "рабочий лагерь",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Ideology",
+    "copy": "!event GiveQuest_WorkSite"
+  },
+  {
+    "defName": "BoomshroomSprout",
+    "name": "росток бум-гриба",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Odyssey",
+    "copy": "!event BoomshroomSprout"
+  },
+  {
+    "defName": "BMT_HagbloomSprout",
+    "name": "росток хагблюма",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Biomes! Polluted Lands",
+    "copy": "!event BMT_HagbloomSprout"
+  },
+  {
+    "defName": "GiveQuest_DistressCall",
+    "name": "сигнал бедствия",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event GiveQuest_DistressCall"
+  },
+  {
+    "defName": "PrisonCampLGE",
+    "name": "спасение пленных",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Go Explore!",
+    "copy": "!event PrisonCampLGE"
+  },
+  {
+    "defName": "MysteriousCargoCube",
+    "name": "таинственный груз — куб",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event MysteriousCargoCube"
+  },
+  {
+    "defName": "MysteriousCargoUnnaturalCorpse",
+    "name": "таинственный груз — мертвец",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event MysteriousCargoUnnaturalCorpse"
+  },
+  {
+    "defName": "MysteriousCargoRevenantSpine",
+    "name": "таинственный груз — хребет ревенанта",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event MysteriousCargoRevenantSpine"
+  },
+  {
+    "defName": "TraderCaravanArrival",
+    "name": "торговый караван",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event TraderCaravanArrival"
+  },
+  {
+    "defName": "PsychicSoothe",
+    "name": "умиротворение",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Core",
+    "copy": "!event PsychicSoothe"
+  },
+  {
+    "defName": "TradeFairSW",
+    "name": "ярмарка",
+    "price": 150,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event TradeFairSW"
+  },
+  {
+    "defName": "DA_HibernatingTroll",
+    "name": "Странный камень",
+    "price": 199,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_HibernatingTroll"
+  },
+  {
+    "defName": "WanderersFireworks",
+    "name": "Бродяги",
+    "price": 300,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Fireworks",
+    "copy": "!event WanderersFireworks"
+  },
+  {
+    "defName": "WanderersSkylantern",
+    "name": "Странники",
+    "price": 300,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Ideology",
+    "copy": "!event WanderersSkylantern"
+  },
+  {
+    "defName": "MFI_HuntersLodge",
+    "name": "домик охотников",
+    "price": 300,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_HuntersLodge"
+  },
+  {
+    "defName": "PoluxTreeSpawn",
+    "name": "древо Поллукса",
+    "price": 300,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Biotech",
+    "copy": "!event PoluxTreeSpawn"
+  },
+  {
+    "defName": "AnimaTreeSpawn",
+    "name": "древо души",
+    "price": 300,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Royalty",
+    "copy": "!event AnimaTreeSpawn"
+  },
+  {
+    "defName": "GauranlenPodSpawn",
+    "name": "росток Гауранлен",
+    "price": 300,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Ideology",
+    "copy": "!event GauranlenPodSpawn"
+  },
+  {
+    "defName": "VEE_Aurora",
+    "name": "полярное сияние",
+    "price": 342,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_Aurora"
+  },
+  {
+    "defName": "RH2GiveQuest_Intro_VenomSnake",
+    "name": "Venom Snake (Змея)",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2GiveQuest_Intro_VenomSnake"
+  },
+  {
+    "defName": "VFEE_GiveQuest_EndGame_Stellarch",
+    "name": "Восхождение Стелларха",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Vanilla Factions Expanded - Empire",
+    "copy": "!event VFEE_GiveQuest_EndGame_Stellarch"
+  },
+  {
+    "defName": "VRE_GiveQuest_Intro_Phytokin",
+    "name": "Друид бродяга",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Vanilla Races Expanded - Phytokin",
+    "copy": "!event VRE_GiveQuest_Intro_Phytokin"
+  },
+  {
+    "defName": "RH2GiveQuest_Intro_CyborgNinja",
+    "name": "Киборг-Ниндзя",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Metal Gear Solid",
+    "copy": "!event RH2GiveQuest_Intro_CyborgNinja"
+  },
+  {
+    "defName": "RefugeePodCrash_Baby",
+    "name": "Крушение капсулы",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Biotech",
+    "copy": "!event RefugeePodCrash_Baby"
+  },
+  {
+    "defName": "RH2GiveQuest_Intro_HideoKojima",
+    "name": "Мирный студент",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2GiveQuest_Intro_HideoKojima"
+  },
+  {
+    "defName": "RH2GiveQuest_Intro_PeaceStudent",
+    "name": "Мирный студент",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2GiveQuest_Intro_PeaceStudent"
+  },
+  {
+    "defName": "RH2GiveQuest_Intro_Mosquito",
+    "name": "Москито",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2GiveQuest_Intro_Mosquito"
+  },
+  {
+    "defName": "MonolithMigration",
+    "name": "Странный сигнал",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event MonolithMigration"
+  },
+  {
+    "defName": "RH2GiveQuest_Intro_HueyEmmerich",
+    "name": "Хью",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2GiveQuest_Intro_HueyEmmerich"
+  },
+  {
+    "defName": "GiveQuest_AncientComplex_Mechanitor",
+    "name": "древний механиторский комплекс",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Biotech",
+    "copy": "!event GiveQuest_AncientComplex_Mechanitor"
+  },
+  {
+    "defName": "GiveQuest_EndGame_RoyalAscent",
+    "name": "знатное восхождение",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Royalty",
+    "copy": "!event GiveQuest_EndGame_RoyalAscent"
+  },
+  {
+    "defName": "GiveQuest_Intro_Deserter",
+    "name": "имперский дезертир",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Royalty",
+    "copy": "!event GiveQuest_Intro_Deserter"
+  },
+  {
+    "defName": "GiveQuest_Intro_Wimp",
+    "name": "имперский хлюпик",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Royalty",
+    "copy": "!event GiveQuest_Intro_Wimp"
+  },
+  {
+    "defName": "RefugeePodCrash_Ghoul",
+    "name": "крушение капсулы с упырём",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event RefugeePodCrash_Ghoul"
+  },
+  {
+    "defName": "GiveQuest_ReliquaryPilgrims",
+    "name": "прибыли паломники",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Ideology",
+    "copy": "!event GiveQuest_ReliquaryPilgrims"
+  },
+  {
+    "defName": "GiveQuest_Beggars",
+    "name": "прибыли попрошайки",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Ideology",
+    "copy": "!event GiveQuest_Beggars"
+  },
+  {
+    "defName": "GiveQuest_MechanoidSignal",
+    "name": "сигнал механоидов",
+    "price": 360,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Odyssey",
+    "copy": "!event GiveQuest_MechanoidSignal"
+  },
+  {
+    "defName": "WorkSite_PeriodicSpawner",
+    "name": "Замечено поселение",
+    "price": 428,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Worksites Expanded",
+    "copy": "!event WorkSite_PeriodicSpawner"
+  },
+  {
+    "defName": "VGE_Comet",
+    "name": "Комета",
+    "price": 526,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Vanilla Gravship Expanded - Chapter 1",
+    "copy": "!event VGE_Comet"
+  },
+  {
+    "defName": "AA_MimeWandererJoinQuest",
+    "name": "Уставший путник",
+    "price": 575,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_MimeWandererJoinQuest"
+  },
+  {
+    "defName": "CreepJoinerJoin_Metalhorror",
+    "name": "жуткий странник",
+    "price": 575,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Anomaly",
+    "copy": "!event CreepJoinerJoin_Metalhorror"
+  },
+  {
+    "defName": "VRE_ChestburstWandererJoinQuest",
+    "name": "странник присоединяется",
+    "price": 575,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Vanilla Races Expanded - Insector",
+    "copy": "!event VRE_ChestburstWandererJoinQuest"
+  },
+  {
+    "defName": "LE_UnexpectedMineralSeams",
+    "name": "Находка",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_UnexpectedMineralSeams"
+  },
+  {
+    "defName": "LE_NutrientRain",
+    "name": "Питательный дождь",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_NutrientRain"
+  },
+  {
+    "defName": "LE_RebelPlanExposed",
+    "name": "План повстанцев раскрыт",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_RebelPlanExposed"
+  },
+  {
+    "defName": "LE_NutrientSurge",
+    "name": "Приток питательности",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_NutrientSurge"
+  },
+  {
+    "defName": "LE_ArtisticRenaissance",
+    "name": "Ренесанс",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ArtisticRenaissance"
+  },
+  {
+    "defName": "LE_PsychicCalm",
+    "name": "Спокойствие",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PsychicCalm"
+  },
+  {
+    "defName": "LE_VegetativeSpurt",
+    "name": "Ускорение роста",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_VegetativeSpurt"
+  },
+  {
+    "defName": "LE_AnimaBloom",
+    "name": "Цветение Анима",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_AnimaBloom"
+  },
+  {
+    "defName": "LE_GauranlenBloom",
+    "name": "Цветение Гуаранлен",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_GauranlenBloom"
+  },
+  {
+    "defName": "LE_BlackMarket",
+    "name": "Черный Рынок",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_BlackMarket"
+  },
+  {
+    "defName": "LE_AtmosphericExcitant",
+    "name": "атмосферный раздражитель",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_AtmosphericExcitant"
+  },
+  {
+    "defName": "LE_SuddenEpiphany",
+    "name": "внезапное озарение",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_SuddenEpiphany"
+  },
+  {
+    "defName": "LE_DielectricResonance",
+    "name": "диэлектрический резонанс",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_DielectricResonance"
+  },
+  {
+    "defName": "LE_GravityLow",
+    "name": "искажение гравитации",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_GravityLow"
+  },
+  {
+    "defName": "LE_MagneticMiracle",
+    "name": "магнитное чудо",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MagneticMiracle"
+  },
+  {
+    "defName": "LE_MassInspiration",
+    "name": "массовое вдохновение",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MassInspiration"
+  },
+  {
+    "defName": "BeeHiveSprout",
+    "name": "образовался улей",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "VGP Vegetable Garden",
+    "copy": "!event BeeHiveSprout"
+  },
+  {
+    "defName": "LE_FavorableReputation",
+    "name": "положительная репутация",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_FavorableReputation"
+  },
+  {
+    "defName": "LE_ResearchBreakthrough",
+    "name": "прорыв в исследованиях",
+    "price": 684,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ResearchBreakthrough"
+  },
+  {
+    "defName": "Infestation_Jelly",
+    "name": "желе насекомых",
+    "price": 750,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Ideology",
+    "copy": "!event Infestation_Jelly"
+  },
+  {
+    "defName": "LE_Gift",
+    "name": "Подарок",
+    "price": 1800,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_Gift"
+  },
+  {
+    "defName": "LE_SilverShower",
+    "name": "Серебряный дождь",
+    "price": 1800,
+    "karma": "Good",
+    "karmaRu": "Позитивное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_SilverShower"
+  },
+  {
+    "defName": "RH2_StrangerJoin_Revengeance",
+    "name": "Странник MGR",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "[RH2] Metal Gear Solid",
+    "copy": "!event RH2_StrangerJoin_Revengeance"
+  },
+  {
+    "defName": "DA_SnaptoadSpawn",
+    "name": "Появление снаптодов",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_SnaptoadSpawn"
+  },
+  {
+    "defName": "AA_IncidentAnimaliskEnters",
+    "name": "Анималиск",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentAnimaliskEnters"
+  },
+  {
+    "defName": "MFI_SettlementBaseAttack",
+    "name": "База вашей фракции атакована.",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_SettlementBaseAttack"
+  },
+  {
+    "defName": "AA_BehemothPasses",
+    "name": "Бегемот бродит",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_BehemothPasses"
+  },
+  {
+    "defName": "DragonsPasses",
+    "name": "Блуждающий дракон",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dragons Descent",
+    "copy": "!event DragonsPasses"
+  },
+  {
+    "defName": "AA_Incident_Gallatross",
+    "name": "Галатрос",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_Incident_Gallatross"
+  },
+  {
+    "defName": "DA_LeviathanSpawnNest",
+    "name": "Гнездо левиафана",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_LeviathanSpawnNest"
+  },
+  {
+    "defName": "Mashed_Ashlands_DaedrothPasses",
+    "name": "Даэдрот",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_DaedrothPasses"
+  },
+  {
+    "defName": "MFI_DiplomaticMarriage",
+    "name": "Дипломатический брак",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_DiplomaticMarriage"
+  },
+  {
+    "defName": "DA_IroncasketBeetleSpawn",
+    "name": "Железный жук",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_IroncasketBeetleSpawn"
+  },
+  {
+    "defName": "AA_Incident_Aerofleets",
+    "name": "Колосальный аэрофлит",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_Incident_Aerofleets"
+  },
+  {
+    "defName": "DA_SilveryMoleSpawn",
+    "name": "Крот",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_SilveryMoleSpawn"
+  },
+  {
+    "defName": "MFI_QuestSpreadingPirateCamp",
+    "name": "Лагерь бандитов увеличивается",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_QuestSpreadingPirateCamp"
+  },
+  {
+    "defName": "DA_SnaptoadFrogletSpawn",
+    "name": "Лягушки",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_SnaptoadFrogletSpawn"
+  },
+  {
+    "defName": "AA_IncidentDunealiskClutchMother",
+    "name": "Мать дюналисков",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentDunealiskClutchMother"
+  },
+  {
+    "defName": "AA_IncidentFeraliskClutchMother",
+    "name": "Мать фералисков",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentFeraliskClutchMother"
+  },
+  {
+    "defName": "MFI_HerdMigration_Ambush",
+    "name": "Миграция стада",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_HerdMigration_Ambush"
+  },
+  {
+    "defName": "AA_Incident_Bumbledrones",
+    "name": "Миграция шмелей",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_Incident_Bumbledrones"
+  },
+  {
+    "defName": "Mashed_Ashlands_OgrimPasses",
+    "name": "Огрим",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_OgrimPasses"
+  },
+  {
+    "defName": "AV_HijackedMechTransportPodCrash",
+    "name": "Отсек механоидов",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "[AV] Mechanoid orbital traders",
+    "copy": "!event AV_HijackedMechTransportPodCrash"
+  },
+  {
+    "defName": "DragonHunting",
+    "name": "Охота дракона",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dragons Descent",
+    "copy": "!event DragonHunting"
+  },
+  {
+    "defName": "acat_OrbitalTraderVisitingOffer",
+    "name": "Предложение от центра торговцев",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Call A Trader",
+    "copy": "!event acat_OrbitalTraderVisitingOffer"
+  },
+  {
+    "defName": "MFI_WoundedCombatants",
+    "name": "Раненые бойцы",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_WoundedCombatants"
+  },
+  {
+    "defName": "AA_IncidentBlizzariskClutchMother",
+    "name": "Снежная Паучиха",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_IncidentBlizzariskClutchMother"
+  },
+  {
+    "defName": "DA_GoldiloxPasses",
+    "name": "Стадо голдилоксов",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_GoldiloxPasses"
+  },
+  {
+    "defName": "AA_CactipineDropPod",
+    "name": "Странная капсула",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_CactipineDropPod"
+  },
+  {
+    "defName": "MFI_MysticalShaman",
+    "name": "Таинственный колдун",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_MysticalShaman"
+  },
+  {
+    "defName": "Alphabeavers",
+    "name": "альфабобры",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event Alphabeavers"
+  },
+  {
+    "defName": "VEE_BattleAnimalsWanderIn",
+    "name": "боевые животные бродят поблизости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_BattleAnimalsWanderIn"
+  },
+  {
+    "defName": "MetalhorrorImplantation",
+    "name": "вживление металлической жути",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Anomaly",
+    "copy": "!event MetalhorrorImplantation"
+  },
+  {
+    "defName": "VisitorGroupSpacerCruise",
+    "name": "гости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Hospitality",
+    "copy": "!event VisitorGroupSpacerCruise"
+  },
+  {
+    "defName": "VisitorGroupSpacerLuxury",
+    "name": "гости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Hospitality",
+    "copy": "!event VisitorGroupSpacerLuxury"
+  },
+  {
+    "defName": "VisitorGroup",
+    "name": "гости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Hospitality",
+    "copy": "!event VisitorGroup"
+  },
+  {
+    "defName": "VisitorGroupMax",
+    "name": "гости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Hospitality",
+    "copy": "!event VisitorGroupMax"
+  },
+  {
+    "defName": "VisitorGroupSelectFaction",
+    "name": "гости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Hospitality",
+    "copy": "!event VisitorGroupSelectFaction"
+  },
+  {
+    "defName": "HappyGuestJoins",
+    "name": "гость присоединяется",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Hospitality",
+    "copy": "!event HappyGuestJoins"
+  },
+  {
+    "defName": "ResourcePodCrash",
+    "name": "грузовые контейнеры",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event ResourcePodCrash"
+  },
+  {
+    "defName": "VEE_Cargopodsweapons",
+    "name": "грузовые контейнеры",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Cargopodsweapons"
+  },
+  {
+    "defName": "VEE_Cargopodsapparel",
+    "name": "грузовые контейнеры",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Cargopodsapparel"
+  },
+  {
+    "defName": "SW_Visitors",
+    "name": "группа посетителей",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Simple Warrants",
+    "copy": "!event SW_Visitors"
+  },
+  {
+    "defName": "PsychicDrone",
+    "name": "гул",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event PsychicDrone"
+  },
+  {
+    "defName": "WildManWandersIn",
+    "name": "дикарь",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event WildManWandersIn"
+  },
+  {
+    "defName": "VEE_WildMenWanderIn",
+    "name": "дикие люди бродят поблизости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_WildMenWanderIn"
+  },
+  {
+    "defName": "MFI_RoadWorks",
+    "name": "дорожные работы",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_RoadWorks"
+  },
+  {
+    "defName": "SelfTame",
+    "name": "животное одомашнилось",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event SelfTame"
+  },
+  {
+    "defName": "VEE_CaravanAnimalsWanderIn",
+    "name": "животные каравана бродят поблизости",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_CaravanAnimalsWanderIn"
+  },
+  {
+    "defName": "FarmAnimalsWanderIn",
+    "name": "животные присоединились",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event FarmAnimalsWanderIn"
+  },
+  {
+    "defName": "VEE_CropSprout",
+    "name": "заросли растения",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_CropSprout"
+  },
+  {
+    "defName": "VEE_Earthquake",
+    "name": "землетрясение",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Earthquake"
+  },
+  {
+    "defName": "ShortCircuit",
+    "name": "короткое замыкание",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event ShortCircuit"
+  },
+  {
+    "defName": "VEE_AnimalPodCrash",
+    "name": "крушение транспортной капсулы с животным",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_AnimalPodCrash"
+  },
+  {
+    "defName": "VEE_ShuttleCrash",
+    "name": "крушение шаттла",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_ShuttleCrash"
+  },
+  {
+    "defName": "DA_LeviathanSpawn",
+    "name": "левиафан",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Dark Ages : Beasts and Monsters",
+    "copy": "!event DA_LeviathanSpawn"
+  },
+  {
+    "defName": "MeteoriteImpact",
+    "name": "метеорит",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event MeteoriteImpact"
+  },
+  {
+    "defName": "VEE_MeteoriteShower",
+    "name": "метеоритный дождь",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_MeteoriteShower"
+  },
+  {
+    "defName": "HerdMigration",
+    "name": "миграция животных",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event HerdMigration"
+  },
+  {
+    "defName": "ShipChunkDrop",
+    "name": "обломок корабля",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event ShipChunkDrop"
+  },
+  {
+    "defName": "OrbitalTraderArrival",
+    "name": "орбитальный торговец",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event OrbitalTraderArrival"
+  },
+  {
+    "defName": "VEE_HuntingParty",
+    "name": "охотничий отряд",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_HuntingParty"
+  },
+  {
+    "defName": "BMT_BunkerBugPasses",
+    "name": "ошибка в системе безопасности бункера",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Biomes! Polluted Lands",
+    "copy": "!event BMT_BunkerBugPasses"
+  },
+  {
+    "defName": "DroughtInitial",
+    "name": "первые признаки засухи",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Odyssey",
+    "copy": "!event DroughtInitial"
+  },
+  {
+    "defName": "TravelerGroup",
+    "name": "путешественники",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event TravelerGroup"
+  },
+  {
+    "defName": "SeasonalFlooding",
+    "name": "сезонное наводнение",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Odyssey",
+    "copy": "!event SeasonalFlooding"
+  },
+  {
+    "defName": "RansomDemand",
+    "name": "требование выкупа",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event RansomDemand"
+  },
+  {
+    "defName": "ThrumboPasses",
+    "name": "трумбо",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event ThrumboPasses"
+  },
+  {
+    "defName": "WeaponsCachePodCrashSW",
+    "name": "хранилище оружия разбилось",
+    "price": 150,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Sparkling Worlds - Full Mod",
+    "copy": "!event WeaponsCachePodCrashSW"
+  },
+  {
+    "defName": "AA_Incident_SkyMeteorite",
+    "name": "Небесный метеорит",
+    "price": 239,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_Incident_SkyMeteorite"
+  },
+  {
+    "defName": "MedicineCargoContainerCrashIncident",
+    "name": "Крушение контейнера с медикаментами",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event MedicineCargoContainerCrashIncident"
+  },
+  {
+    "defName": "NutrientDispenserCrashIncident",
+    "name": "Крушение раздатчика питательных веществ",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event NutrientDispenserCrashIncident"
+  },
+  {
+    "defName": "BatteriesModuleCrashIncident",
+    "name": "Батарейный модуль",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event BatteriesModuleCrashIncident"
+  },
+  {
+    "defName": "VEE_FertileRains",
+    "name": "ГрибнойДождь",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_FertileRains"
+  },
+  {
+    "defName": "AA_ResourcePodCrash",
+    "name": "Груз Альфа Животных",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Alpha Animals",
+    "copy": "!event AA_ResourcePodCrash"
+  },
+  {
+    "defName": "AnimalPensCrashIncident",
+    "name": "Груз домашних животных",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event AnimalPensCrashIncident"
+  },
+  {
+    "defName": "ShipEngineCrashIncident",
+    "name": "Двигательный отсек",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ShipEngineCrashIncident"
+  },
+  {
+    "defName": "MFI_AnnualExpo",
+    "name": "Ежегодная выставка",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "More Faction Interaction (Continued)",
+    "copy": "!event MFI_AnnualExpo"
+  },
+  {
+    "defName": "BS_WomanInBlueJoin",
+    "name": "Женщина в синем",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Big and Small - Genes & More",
+    "copy": "!event BS_WomanInBlueJoin"
+  },
+  {
+    "defName": "CryptoSleepBlockCrashIncident_Starting",
+    "name": "Запуск аварийного выхода из криптосна",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event CryptoSleepBlockCrashIncident_Starting"
+  },
+  {
+    "defName": "AlienNestCrashIncident",
+    "name": "Зараженные обломки",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event AlienNestCrashIncident"
+  },
+  {
+    "defName": "ShipAICoreIncident",
+    "name": "ИИ отсек",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ShipAICoreIncident"
+  },
+  {
+    "defName": "FurnitureCargoContainerCrashIncident",
+    "name": "ИКЕА",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event FurnitureCargoContainerCrashIncident"
+  },
+  {
+    "defName": "Mashed_Ashlands_MudcrabMerchantMeeting",
+    "name": "Краб-торговец",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_MudcrabMerchantMeeting"
+  },
+  {
+    "defName": "CryptoSleepBlockCrashIncident",
+    "name": "Крипто-отсек",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event CryptoSleepBlockCrashIncident"
+  },
+  {
+    "defName": "WeaponSafeCrashIncident",
+    "name": "Крушение палубы",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event WeaponSafeCrashIncident"
+  },
+  {
+    "defName": "RH2_MillerMerchant",
+    "name": "Миллер",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "[RH2] Faction: Militaires Sans Frontieres",
+    "copy": "!event RH2_MillerMerchant"
+  },
+  {
+    "defName": "ProductionModuleCrashIncident",
+    "name": "Отсек завод",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ProductionModuleCrashIncident"
+  },
+  {
+    "defName": "PrisonBlockCrashIncident",
+    "name": "Отсек заключенных",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event PrisonBlockCrashIncident"
+  },
+  {
+    "defName": "SimpleShipPartCrashIncident",
+    "name": "Отсек запчастей",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event SimpleShipPartCrashIncident"
+  },
+  {
+    "defName": "ArtCargoContainerCrashIncident",
+    "name": "Отсек искусства",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ArtCargoContainerCrashIncident"
+  },
+  {
+    "defName": "ContrabandCargoContainerCrashIncident",
+    "name": "Отсек контрабанды",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ContrabandCargoContainerCrashIncident"
+  },
+  {
+    "defName": "NeuroCargoContainerCrashIncident",
+    "name": "Отсек нейротренеров",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event NeuroCargoContainerCrashIncident"
+  },
+  {
+    "defName": "ApparelCargoContainerCrashIncident",
+    "name": "Отсек одежды",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ApparelCargoContainerCrashIncident"
+  },
+  {
+    "defName": "FoodCargoContainerCrashIncident",
+    "name": "Отсек с едой",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event FoodCargoContainerCrashIncident"
+  },
+  {
+    "defName": "AnimalPensDomesticCrashIncident",
+    "name": "Отсек с животными",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event AnimalPensDomesticCrashIncident"
+  },
+  {
+    "defName": "ResourcesCargoContainerCrashIncident",
+    "name": "Отсек с ресурсами",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ResourcesCargoContainerCrashIncident"
+  },
+  {
+    "defName": "HighTechModuleCrashIncident",
+    "name": "Отсек хайтек",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event HighTechModuleCrashIncident"
+  },
+  {
+    "defName": "ShipReactorCrashIncident",
+    "name": "Реактор корабля",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event ShipReactorCrashIncident"
+  },
+  {
+    "defName": "MixedCargoContainerCrashIncident",
+    "name": "Рыночный отсек",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Crash Landing",
+    "copy": "!event MixedCargoContainerCrashIncident"
+  },
+  {
+    "defName": "Mashed_Ashlands_ScribMerchantMeeting",
+    "name": "Скриб торговец",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_ScribMerchantMeeting"
+  },
+  {
+    "defName": "CAFriendlyCaravan",
+    "name": "Торговый караван",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Caravan Adventures",
+    "copy": "!event CAFriendlyCaravan"
+  },
+  {
+    "defName": "CaravanMeeting",
+    "name": "встреча караванов",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event CaravanMeeting"
+  },
+  {
+    "defName": "HarbingerTreeProvoked",
+    "name": "древо-предвестник",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Anomaly",
+    "copy": "!event HarbingerTreeProvoked"
+  },
+  {
+    "defName": "HarbingerTreeSpawn",
+    "name": "древо-предвестник",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Anomaly",
+    "copy": "!event HarbingerTreeSpawn"
+  },
+  {
+    "defName": "SmallRuinsFound",
+    "name": "заброшенная постройка",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Real Ruins",
+    "copy": "!event SmallRuinsFound"
+  },
+  {
+    "defName": "VoidCuriosity",
+    "name": "интерес к пустоте",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Anomaly",
+    "copy": "!event VoidCuriosity"
+  },
+  {
+    "defName": "StrangerInBlackJoin",
+    "name": "незнакомец в чёрном",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event StrangerInBlackJoin"
+  },
+  {
+    "defName": "GoldenCubeArrival",
+    "name": "появление золотистого куба",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Anomaly",
+    "copy": "!event GoldenCubeArrival"
+  },
+  {
+    "defName": "UnnaturalCorpseArrival",
+    "name": "появление странного мертвеца",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Anomaly",
+    "copy": "!event UnnaturalCorpseArrival"
+  },
+  {
+    "defName": "CaravanArrivalTributeCollector",
+    "name": "прибытие каравана сборщика податей",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Royalty",
+    "copy": "!event CaravanArrivalTributeCollector"
+  },
+  {
+    "defName": "GameEndedWanderersJoin",
+    "name": "странники",
+    "price": 300,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Core",
+    "copy": "!event GameEndedWanderersJoin"
+  },
+  {
+    "defName": "KV_WandererJoin",
+    "name": "Бродяга",
+    "price": 475,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Ketaros Veterans",
+    "copy": "!event KV_WandererJoin"
+  },
+  {
+    "defName": "KV_WildManWandersIn",
+    "name": "Отшельник",
+    "price": 475,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Ketaros Veterans",
+    "copy": "!event KV_WildManWandersIn"
+  },
+  {
+    "defName": "WorkSite_TraderMention",
+    "name": "Рабочее место",
+    "price": 475,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Worksites Expanded",
+    "copy": "!event WorkSite_TraderMention"
+  },
+  {
+    "defName": "Mashed_Ashlands_ScampMerchantMeeting",
+    "name": "Скамп торговец",
+    "price": 475,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Mashed's Ashlands",
+    "copy": "!event Mashed_Ashlands_ScampMerchantMeeting"
+  },
+  {
+    "defName": "VEE_WhiteoutRefugees",
+    "name": "отчаявшиеся беженцы",
+    "price": 475,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_WhiteoutRefugees"
+  },
+  {
+    "defName": "VEE_TidalFloodingIncident",
+    "name": "приливное наводнение",
+    "price": 475,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_TidalFloodingIncident"
+  },
+  {
+    "defName": "VPE_EltexMeteorite",
+    "name": "Метеорит элтекса",
+    "price": 479,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Psycasts Expanded",
+    "copy": "!event VPE_EltexMeteorite"
+  },
+  {
+    "defName": "VEE_LongNight",
+    "name": "долгая ночь",
+    "price": 600,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_LongNight"
+  },
+  {
+    "defName": "VEE_PsychicRain",
+    "name": "психический дождь",
+    "price": 600,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_PsychicRain"
+  },
+  {
+    "defName": "VEE_PsychicBloom",
+    "name": "психическое цветение",
+    "price": 600,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_PsychicBloom"
+  },
+  {
+    "defName": "LE_ArchotechPsychosis",
+    "name": "Архотех-психоз",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ArchotechPsychosis"
+  },
+  {
+    "defName": "LE_AtmosphericAphrodisiac",
+    "name": "Атмосферное влечение",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_AtmosphericAphrodisiac"
+  },
+  {
+    "defName": "LE_ForceWeather_Windy",
+    "name": "Ветер",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Windy"
+  },
+  {
+    "defName": "VEE_PsychicHum",
+    "name": "Гул",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_PsychicHum"
+  },
+  {
+    "defName": "LE_SupplyChainShortage",
+    "name": "Дефицит поставок",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_SupplyChainShortage"
+  },
+  {
+    "defName": "LE_ForceWeather_Rain",
+    "name": "Дождь",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Rain"
+  },
+  {
+    "defName": "LE_SubspaceNoise",
+    "name": "Звуки космоса",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_SubspaceNoise"
+  },
+  {
+    "defName": "VEE_Crashlanded",
+    "name": "Крушение с выжившими",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Crashlanded"
+  },
+  {
+    "defName": "VEE_Whiteout",
+    "name": "Мгла",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Whiteout"
+  },
+  {
+    "defName": "LE_ForceWeather_SnowGentle",
+    "name": "Мелкий снег",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_SnowGentle"
+  },
+  {
+    "defName": "LE_MechaniteCloud",
+    "name": "Нано облако",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MechaniteCloud"
+  },
+  {
+    "defName": "LE_PsychicDeadzone",
+    "name": "Нулевая зона",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PsychicDeadzone"
+  },
+  {
+    "defName": "VEE_Scorch",
+    "name": "Огонь",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_Scorch"
+  },
+  {
+    "defName": "LE_ForceWeather_Overcast",
+    "name": "Пасмурно",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Overcast"
+  },
+  {
+    "defName": "VEE_PsychicOverdrive",
+    "name": "Перегрузка",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_PsychicOverdrive"
+  },
+  {
+    "defName": "LE_MechanoidOverclock",
+    "name": "Разгон механического устройства",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MechanoidOverclock"
+  },
+  {
+    "defName": "LE_MechanoidThrottling",
+    "name": "Разгон механоида",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_MechanoidThrottling"
+  },
+  {
+    "defName": "LE_ForceWeather_GrayPall",
+    "name": "Серая пелена",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_GrayPall"
+  },
+  {
+    "defName": "VEE_PsychicStimulation",
+    "name": "Стимуляция",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Events Expanded",
+    "copy": "!event VEE_PsychicStimulation"
+  },
+  {
+    "defName": "LE_PredatorPasses",
+    "name": "Территория хищников",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PredatorPasses"
+  },
+  {
+    "defName": "LE_ForceWeather_Fog",
+    "name": "Туман",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Fog"
+  },
+  {
+    "defName": "LE_DissipationEMP",
+    "name": "ЭМИ",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_DissipationEMP"
+  },
+  {
+    "defName": "LE_PsychicEcho",
+    "name": "Эхо",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PsychicEcho"
+  },
+  {
+    "defName": "LE_ForceWeather_Clear",
+    "name": "Ясная погода",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_ForceWeather_Clear"
+  },
+  {
+    "defName": "VEE_Alphabeavers",
+    "name": "альфабобры",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_Alphabeavers"
+  },
+  {
+    "defName": "LE_FeralNeurotoxin",
+    "name": "дикий нейротоксин",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_FeralNeurotoxin"
+  },
+  {
+    "defName": "LE_InfrasonicTremor",
+    "name": "инфразвуковой тремор",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_InfrasonicTremor"
+  },
+  {
+    "defName": "VEE_MigratoryHerds",
+    "name": "миграция животных",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Vanilla Landmarks Expanded",
+    "copy": "!event VEE_MigratoryHerds"
+  },
+  {
+    "defName": "LE_BiomeExpansion",
+    "name": "расширение биома",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_BiomeExpansion"
+  },
+  {
+    "defName": "LE_PowerTrip",
+    "name": "упоение властью",
+    "price": 684,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_PowerTrip"
+  },
+  {
+    "defName": "LE_WashedUpFlotsam",
+    "name": "вымытые обломки",
+    "price": 1800,
+    "karma": "Neutral",
+    "karmaRu": "Нейтральное",
+    "mod": "Leo - Events",
+    "copy": "!event LE_WashedUpFlotsam"
+  }
+]

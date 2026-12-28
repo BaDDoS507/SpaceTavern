@@ -1,0 +1,21 @@
+{
+  "title": "Space Tavern — RimWorld Interactive",
+  "prefix": "!",
+  "buyPrefix": "#",
+  "currency": "silver",
+  "currencyRu": "серебро",
+  "startingCoins": 1000,
+  "baseCoinReward": 15,
+  "vipExtraCoins": 15,
+  "modExtraCoins": 5,
+  "counts": {
+    "commands": 83,
+    "commandsEnabled": 81,
+    "store": 600,
+    "incidents": 428,
+    "weather": 15,
+    "races": 65,
+    "xenotypes": 3212,
+    "traits": 288
+  }
+}
