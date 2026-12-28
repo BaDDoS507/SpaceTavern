@@ -18,14 +18,32 @@ async function copyText(text) {
     ta.remove();
   }
   const toast = document.getElementById("toast");
-  toast.textContent = "Скопировано!";
+  toast.textContent = "КОМАНДА СКОПИРОВАНА";
   toast.classList.add("show");
   clearTimeout(copyText._t);
   copyText._t = setTimeout(() => toast.classList.remove("show"), 1200);
 }
 
 function copyBtn(text, label) {
-  return '<button class="copy" data-copy="' + esc(text) + '">' + esc(label || "Копировать") + "</button>";
+  return '<button class="copy" data-copy="' + esc(text) + '"><svg class="copy-ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.2" y="2.4" width="8.2" height="10.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.2 5.4V13.4h7.2" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>' + esc(label || "Копировать") + "</button>";
+}
+
+function syncChrome() {
+  const tel = document.querySelector(".telemetry");
+  if (!tel) return;
+  document.documentElement.style.setProperty("--telemetry-h", tel.offsetHeight + "px");
+}
+
+function fillStats() {
+  const c = (state.meta && state.meta.counts) || {};
+  const set = (id, value) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value;
+  };
+  set("statCommands", c.commandsEnabled != null ? c.commandsEnabled + " / " + c.commands : "—");
+  set("statStore", c.store != null ? String(c.store) : "—");
+  set("statEvents", c.incidents != null ? (c.incidents + (c.weather || 0)) : "—");
+  set("statCurrency", state.meta.currencyRu || "—");
 }
 
 document.addEventListener("click", (e) => {
@@ -217,8 +235,9 @@ function eventsPanel() {
     if (page > pages) page = pages;
     const slice = list.slice((page - 1) * PAGE, page * PAGE);
     document.getElementById("evList").innerHTML = slice.map(i => {
-      const cls = i.karma === "Good" ? "good" : i.karma === "Bad" ? "bad" : i.karma === "Doom" ? "doom" : "";
-      return '<article class="card"><h3>' + esc(i.name) + '</h3><div class="row"><span class="badge ' + cls + '">' + esc(i.kind === "weather" ? "Погода · " : "") + esc(i.karmaRu) + '</span><span class="price">' + esc(i.price) + '</span></div><div class="muted">' + esc(i.defName) + '</div><div class="cmd">' + esc(i.copy) + "</div>" + copyBtn(i.copy) + "</article>";
+      const cls = i.karma === "Good" ? "good" : i.karma === "Bad" ? "bad" : i.karma === "Doom" ? "doom" : "neutral";
+      const kindCls = i.kind === "weather" ? " weather" : "";
+      return '<article class="card ' + cls + kindCls + '"><h3>' + esc(i.name) + '</h3><div class="row"><span class="badge ' + cls + '">' + esc(i.kind === "weather" ? "Погода · " : "") + esc(i.karmaRu) + '</span><span class="price">' + esc(i.price) + '</span></div><div class="muted">' + esc(i.defName) + '</div><div class="cmd">' + esc(i.copy) + "</div>" + copyBtn(i.copy) + "</article>";
     }).join("") || '<p class="muted">Ничего не найдено.</p>';
     document.getElementById("evPager").innerHTML = '<button class="pagebtn" id="evPrev">Назад</button><span>Стр. ' + page + " / " + pages + '</span><button class="pagebtn" id="evNext">Вперёд</button>';
     document.getElementById("evPrev").onclick = () => { page = Math.max(1, page - 1); render(); };
@@ -276,10 +295,15 @@ function racesPanel() {
   render();
 }
 
+syncChrome();
+window.addEventListener("resize", syncChrome);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncChrome);
+
 async function load() {
   const names = ["meta", "commands", "store", "incidents", "weather", "races", "xenotypes", "traits"];
   const vals = await Promise.all(names.map(n => fetch("data/" + n + ".json").then(r => r.json())));
   names.forEach((n, i) => state[n] = vals[i]);
+  fillStats();
   startPanel();
   myPawnPanel();
   commandsPanel();
