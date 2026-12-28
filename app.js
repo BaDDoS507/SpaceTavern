@@ -40,6 +40,33 @@ function showTab(id) {
   document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === id));
 }
 
+function commandHay(c) {
+  return [c.command, c.live, c.label, c.description, c.usage, c.alias, c.english, c.categoryRu, c.subCategoryRu].join(" ").toLowerCase();
+}
+
+function commandCard(c, extraBadges) {
+  const ru = c.liveUsable && c.live.toLowerCase() !== c.command.toLowerCase() ? '<div class="muted">По-русски в чате: <code>!' + esc(c.live) + "</code></div>" : "";
+  const broken = !c.liveUsable ? '<div class="muted">Русское имя этой команды содержит пробел, поэтому используй английский вариант.</div>' : "";
+  return '<article class="card' + (c.enabled ? "" : " off") + '">' +
+    "<h3>" + esc(c.label) + "</h3>" +
+    '<div class="cmd">' + esc(c.copy) + "</div>" +
+    '<div class="row">' + (extraBadges || "") + '<span class="badge">' + esc(c.permissionRu) + '</span><span class="badge">кулдаун ' + esc(c.cooldown) + ' с</span>' + (c.enabled ? "" : '<span class="badge bad">выключена</span>') + "</div>" +
+    '<p class="muted">' + esc(c.description) + "</p>" +
+    '<div class="muted">Синтаксис: <code>' + esc(c.usage) + "</code></div>" +
+    ru + broken +
+    copyBtn(c.copy) +
+  "</article>";
+}
+
+function bindChips(box, attr, onPick) {
+  box.addEventListener("click", (e) => {
+    const b = e.target.closest("[" + attr + "]");
+    if (!b) return;
+    box.querySelectorAll(".chip").forEach(x => x.classList.toggle("active", x === b));
+    onPick(b.getAttribute(attr));
+  });
+}
+
 function startPanel() {
   const m = state.meta;
   const quick = [
@@ -64,42 +91,68 @@ function startPanel() {
     '</div>';
 }
 
+function myPawnPanel() {
+  const root = document.getElementById("mypawn");
+  root.innerHTML =
+    '<p class="intro muted">Команды для создания, экипировки и общения со своей пешкой. Скопируй нужную и вставь в чат.</p>' +
+    '<div class="toolbar"><input id="pawnQ" placeholder="Поиск команды своей пешки"><div class="row" id="pawnSub"></div></div>' +
+    '<div class="muted" id="pawnCount"></div>' +
+    '<div class="grid" id="pawnList"></div>';
+  const subs = [
+    ["all", "Все"],
+    ["pawn_core", "Создание и статус"],
+    ["pawn_gear", "Экипировка и лечение"],
+    ["pawn_build", "Внешность, черты и навыки"],
+    ["pawn_social", "Общение и отношения"]
+  ];
+  let sub = "all";
+  const box = document.getElementById("pawnSub");
+  box.innerHTML = subs.map(([k, l]) => '<button class="chip' + (k === "all" ? " active" : "") + '" data-sub="' + k + '">' + l + "</button>").join("");
+  function render() {
+    const q = document.getElementById("pawnQ").value.trim().toLowerCase();
+    const list = state.commands.filter(c => {
+      if (c.category !== "pawn") return false;
+      if (sub !== "all" && c.subCategory !== sub) return false;
+      return !q || commandHay(c).includes(q);
+    });
+    document.getElementById("pawnCount").textContent = "Найдено: " + list.length;
+    document.getElementById("pawnList").innerHTML = list.map(c => commandCard(c, '<span class="badge cat">' + esc(c.subCategoryRu) + "</span>")).join("") || '<p class="muted">Ничего не найдено.</p>';
+  }
+  document.getElementById("pawnQ").addEventListener("input", render);
+  bindChips(box, "data-sub", (value) => { sub = value; render(); });
+  render();
+}
+
 function commandsPanel() {
   const root = document.getElementById("commands");
-  root.innerHTML = '<div class="toolbar"><input id="cmdQ" placeholder="Поиск команды"><div class="row" id="cmdPerm"></div></div><div class="grid" id="cmdList"></div>';
+  root.innerHTML = '<div class="toolbar"><input id="cmdQ" placeholder="Поиск команды"><div class="row" id="cmdCat"></div><div class="row" id="cmdPerm"></div></div><div class="grid" id="cmdList"></div>';
+  const cats = [
+    ["all", "Все"],
+    ["pawn", "Моя пешка"],
+    ["economy", "Экономика и магазин"],
+    ["world", "События и мир"],
+    ["info", "Колония и справка"],
+    ["mod", "Модерация"]
+  ];
   const perms = [["all", "Все"], ["everyone", "Все зрители"], ["subscriber", "Подписчики"], ["vip", "VIP"], ["moderator", "Модераторы"]];
+  let cat = "all";
   let perm = "all";
+  const catBox = document.getElementById("cmdCat");
   const box = document.getElementById("cmdPerm");
+  catBox.innerHTML = cats.map(([k, l]) => '<button class="chip' + (k === "all" ? " active" : "") + '" data-cat="' + k + '">' + l + "</button>").join("");
   box.innerHTML = perms.map(([k, l]) => '<button class="chip' + (k === "all" ? " active" : "") + '" data-perm="' + k + '">' + l + "</button>").join("");
   function render() {
     const q = document.getElementById("cmdQ").value.trim().toLowerCase();
     const list = state.commands.filter(c => {
+      if (cat !== "all" && c.category !== cat) return false;
       if (perm !== "all" && c.permission !== perm) return false;
-      const hay = [c.command, c.live, c.label, c.description, c.usage].join(" ").toLowerCase();
-      return !q || hay.includes(q);
+      return !q || commandHay(c).includes(q);
     });
-    document.getElementById("cmdList").innerHTML = list.map(c => {
-      const ru = c.liveUsable && c.live.toLowerCase() !== c.command.toLowerCase() ? '<div class="muted">По-русски в чате: <code>!' + esc(c.live) + "</code></div>" : "";
-      const broken = !c.liveUsable ? '<div class="muted">Русское имя этой команды содержит пробел, поэтому используй английский вариант.</div>' : "";
-      return '<article class="card' + (c.enabled ? "" : " off") + '">' +
-        "<h3>" + esc(c.label) + "</h3>" +
-        '<div class="cmd">' + esc(c.copy) + "</div>" +
-        '<div class="row"><span class="badge">' + esc(c.permissionRu) + '</span><span class="badge">кулдаун ' + esc(c.cooldown) + ' с</span>' + (c.enabled ? "" : '<span class="badge bad">выключена</span>') + "</div>" +
-        '<p class="muted">' + esc(c.description) + "</p>" +
-        '<div class="muted">Синтаксис: <code>' + esc(c.usage) + "</code></div>" +
-        ru + broken +
-        copyBtn(c.copy) +
-      "</article>";
-    }).join("") || '<p class="muted">Ничего не найдено.</p>';
+    document.getElementById("cmdList").innerHTML = list.map(c => commandCard(c, '<span class="badge cat">' + esc(c.categoryRu) + "</span>")).join("") || '<p class="muted">Ничего не найдено.</p>';
   }
   document.getElementById("cmdQ").addEventListener("input", render);
-  box.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-perm]");
-    if (!b) return;
-    perm = b.dataset.perm;
-    box.querySelectorAll(".chip").forEach(x => x.classList.toggle("active", x === b));
-    render();
-  });
+  bindChips(catBox, "data-cat", (value) => { cat = value; render(); });
+  bindChips(box, "data-perm", (value) => { perm = value; render(); });
   render();
 }
 
@@ -228,6 +281,7 @@ async function load() {
   const vals = await Promise.all(names.map(n => fetch("data/" + n + ".json").then(r => r.json())));
   names.forEach((n, i) => state[n] = vals[i]);
   startPanel();
+  myPawnPanel();
   commandsPanel();
   storePanel();
   eventsPanel();

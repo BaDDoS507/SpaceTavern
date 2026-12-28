@@ -37,9 +37,13 @@ main { max-width: 1180px; margin: 0 auto; padding: 16px 18px 48px; }
 .copy { background: #1d3b34; border-color: #2f6b5c; color: #d9fff2; font-weight: 700; }
 .copy:active { transform: scale(.98); }
 .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; align-items: center; }
+#mypawn .toolbar .row, #commands .toolbar .row { width: 100%; }
+#pawnCount { margin: 0 0 12px; }
+.intro { margin: 0 0 12px; }
 input, select { background: #0c1424; color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; min-width: 180px; }
 input { flex: 1; }
 .badge { font-size: 12px; border-radius: 999px; padding: 3px 8px; border: 1px solid var(--line); color: var(--muted); }
+.badge.cat { color: var(--gold); border-color: #6a5428; }
 .badge.good { color: var(--good); }
 .badge.bad { color: var(--bad); }
 .badge.doom { color: var(--doom); }
@@ -54,4 +58,5 @@ input { flex: 1; }
   h1 { font-size: 24px; }
   .grid { grid-template-columns: 1fr; }
   input, select { min-width: 100%; }
+  .tabs button { padding: 8px 10px; }
 }
